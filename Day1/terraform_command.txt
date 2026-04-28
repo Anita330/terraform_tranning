@@ -1,0 +1,45 @@
+1. terraform init
+download provider plugins, sets up backend, prepare the directory for use
+2. terraform validate 
+finds syntex error,dosen't access cloud resource
+3. terraform fmt 
+formate your terreform code,makes code clean and consistent
+4.terraform plan
+shows what changes terraform will make before applying 
+5. terraform plan -out=tfplan
+compare current state vs desire config
+6.terraform apply
+apply the changes to create/update infrastructure
+7.terraform destroy
+deletes all resource manage by terraform
+8. terraform state list
+list resource in the state file
+9. terraform state show
+show details of specific resource
+10. terraform state rm
+remove resource from state (without deleteing it)
+11. terraform import 
+import existing infrastructure into terraform
+12. terraform output
+disply output variables
+13. terreform show
+disply state or plan file
+14. terraform graph
+creates a dependency graph
+15. terraform workspace list
+list all workspace
+16. terraform workspace new
+create a new workspace
+17. terraform workspace select 
+switch workspace
+18. terraform refresh
+update state file with real infrastructure
+19. terraform taint
+terraform taint aws_instance.my_ec2
+mark a resource for recreation
+20. terraform untaint 
+terraform untaint aws_instance.my_ec2
+remove taint from resource
+21. terraform providers
+show providers used
+
